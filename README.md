@@ -2,7 +2,7 @@
 
 A home SOC lab for monitoring Windows endpoints with Wazuh, with custom detection rules and Suricata network detection.
 
-📄 **[Full technical walkthrough (PDF)](Wazuh_SOC_Lab_Report_final.pdf)**
+📄 **[Full technical walkthrough (PDF)](Wazuh_soc-_Lab_Report_final.pdf)**
 
 ## Lab Components
 
